@@ -1,0 +1,104 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(rgb(0, 0, 0), rgb(60, 59, 80));
+  height: 572px;
+}
+
+img {
+  border-radius: 30px;
+}
+
+.area {
+  height: 500px;
+  width: 300px;
+  background: linear-gradient(rgb(148, 148, 255), rgb(73, 70, 255));
+  border-radius: 30px;
+}
+
+.search {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+  margin-top: 30px;
+}
+
+.search-area {
+  border-radius: 10px;
+  height: 30px;
+  width: 220px;
+  border: 0px;
+  background-color: rgb(106, 106, 255);
+}
+
+.search-area::placeholder {
+  color: white;
+}
+
+.search-btn {
+  height: 30px;
+  width: 40px;
+  border-radius: 10px;
+  border: 0px;
+  background-color: rgb(106, 106, 255);
+  color: white;
+}
+
+.search-btn:hover {
+  background-color: rgb(87, 75, 255);
+}
+
+.search-area:hover {
+  background-color: rgb(87, 75, 255);
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 30px;
+}
+.bottom {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+  margin-top: 10px;
+}
+
+.city {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.temp {
+  font-size: 40px;
+  margin: 10px;
+}
+
+.feels {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+p {
+  margin: 0;
+}
+
+.po {
+  margin-left: 20px;
+  height: 50px;
+  width: 45px;
+}
+
+.new {
+  background-color: rgb(255, 159, 159);
+  position: absolute;
+  top: 30;
+  font-size: medium;
+  padding: 5px;
+  border-radius: 20px;
+  margin-top: 70px;
+}
